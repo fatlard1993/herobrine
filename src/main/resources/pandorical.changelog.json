@@ -3,6 +3,9 @@
 		"Adds Herobrine. Not a mob you can hit: every player carries a level of dread that the world around them raises and lowers."
 	],
 	"versions": {
+		"3.0.5": [
+			"Logs through the mod's SLF4J logger, as the rest of the suite does, rather than printing to stdout."
+		],
 		"3.0.4": [
 			"Describes itself in one short line of what it adds."
 		],
