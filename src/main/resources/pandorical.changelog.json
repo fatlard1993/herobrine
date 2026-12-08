@@ -3,6 +3,9 @@
 		"Adds Herobrine. Not a mob you can hit: every player carries a level of dread that the world around them raises and lowers."
 	],
 	"versions": {
+		"3.0.7": [
+			"The short description says how Herobrine comes, rather than only that he does."
+		],
 		"3.0.6": [
 			"Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
 		],
