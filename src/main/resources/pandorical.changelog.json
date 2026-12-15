@@ -5,22 +5,10 @@
 	"group": "Creatures",
 	"versions": {
 		"3.0.8": [
-			"Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+			"Runs on Minecraft 26.4."
 		],
 		"3.0.7": [
 			"The short description says how Herobrine comes, rather than only that he does."
-		],
-		"3.0.6": [
-			"Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
-		],
-		"3.0.5": [
-			"Logs through the mod's SLF4J logger, as the rest of the suite does, rather than printing to stdout."
-		],
-		"3.0.4": [
-			"Describes itself in one short line of what it adds."
-		],
-		"3.0.3": [
-			"Drop changelog notes for changes nothing in the game shows."
 		],
 		"3.0.1": [
 			"Added Herobrine."
