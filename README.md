@@ -1,5 +1,7 @@
 # Herobrine
 
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/herobrine"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+
 A Fabric mod that adds Herobrine.
 
 Legends say Herobrine wanders the far edges of the world; silent, watchful, and unseen. Some describe him as a ghost of the game's past, others as a shared myth born from glitches, campfire stories, and imagination. Whether omen, memory, or metaphor, Herobrine endures as a symbol of mystery; reminding players that even familiar worlds can still hold the unknown.
