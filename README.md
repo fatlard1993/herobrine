@@ -4,6 +4,8 @@
 
 A Fabric mod that adds Herobrine.
 
+![A dark wooded island seen across open water at night under low cloud, with a small red light among the trees](screenshots/island-at-night.jpg)
+
 Legends say Herobrine wanders the far edges of the world; silent, watchful, and unseen. Some describe him as a ghost of the game's past, others as a shared myth born from glitches, campfire stories, and imagination. Whether omen, memory, or metaphor, Herobrine endures as a symbol of mystery; reminding players that even familiar worlds can still hold the unknown.
 
 > The only mod to add the `REAL` Herobrine back into the game
